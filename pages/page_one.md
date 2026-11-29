@@ -14,7 +14,7 @@ From the perspective of students and researchers, transparency is not only helpf
 
 If I imagine someone maintaining a popular Python library, open-source becomes an opportunity for collaborating with experts and an opportunity to develop your skillset, all while gaining some recognition.
 
-Lastly, when it comes to security, as we have seen with the PHP2Shell [3,4] case, open-source means a lot of eyes, and now also AI, can review code for vulnerabilities. This of course means security flaws may be identified and fixed more rapidly.
+Lastly, when it comes to security, as we have seen with the PHP2Shell [3,4] case, open-source means a lot of eyes, and now also AI, can review code for vulnerabilities. This can help security flaws be identified and fixed more rapidly than in proprietary software, where only a small internal team has access to the source code. An additional advantage could be that security claims can be independently verified by researchers and developers rather than simply be trusted.
 
 ## References 
 
