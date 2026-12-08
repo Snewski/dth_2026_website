@@ -40,51 +40,22 @@ const featureArt = (i) => {
 };
 
 const moveCarousel = (e, direction) => {
-  console.log(typeof artInFocus);
-  console.log(artInFocus);
-  switch (parseInt(artInFocus)) {
-    case 1:
-      if (direction == "next") {
-        artInFocus = parseInt(artInFocus) + 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        featureArt(artInFocus);
-        btnLeft.classList.remove("btnDisabled");
-        btnLeft.removeAttribute("disabled");
-      }
-      break;
-    case 2:
-      if (direction == "prev") {
-        artInFocus = parseInt(artInFocus) - 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
-        featureArt(artInFocus);
-      } else if (direction == "next") {
-        artInFocus = parseInt(artInFocus) + 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
-        featureArt(artInFocus);
-      }
-      break;
-    case 3:
-      if (direction == "prev") {
-        artInFocus = parseInt(artInFocus) - 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        featureArt(artInFocus);
-        btnRight.classList.remove("btnDisabled");
-        btnRight.removeAttribute("disabled");
-      }
-      break;
+  let current = parseInt(artInFocus);
+
+  if (direction === "next" && current < 4) {
+    current++;
+  } else if (direction === "prev" && current > 1) {
+    current--;
   }
+
+  artInFocus = current.toString();
+  featureArt(artInFocus);
+
+  btnLeft.disabled = current === 1;
+  btnLeft.classList.toggle("btnDisabled", current === 1);
+
+  btnRight.disabled = current === 4;
+  btnRight.classList.toggle("btnDisabled", current === 4);
 };
 
 // only pages that have a carousel get the buttons wired up
