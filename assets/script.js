@@ -14,6 +14,8 @@ if (page === null || page === "page_one") {
   hero.classList.add("hero-page-two");
 } else if (page === "page_three") {
   hero.classList.add("hero-page-three");
+} else if (page === "page_four") {
+  hero.classList.add("hero-page-four");
 }
 
 

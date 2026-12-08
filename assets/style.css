@@ -78,6 +78,10 @@ section {
   background-image: url("./images/cluster.png");
 }
 
+.hero-page-four {
+  background-image: url("./images/scam.jpg");
+}
+
 .hero-page-one h1 {
   color: white;
 }
